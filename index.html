@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bayline Booking | Websites with online booking for local practices in Gqeberha</title>
+<meta name="description" content="Simple, professional websites with online booking, automatic reminders and WhatsApp for physios, therapists and consultants in Gqeberha. Get a free sample page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<!--
+BEFORE PUBLISHING: search for 27XXXXXXXXX (your WhatsApp, e.g. 27821234567, no + or spaces),
+[your email] and [Your name], and replace them.
+-->
+<style>
+:root{
+  --ink:#1b3b36; --ink-soft:#46605b; --mist:#eef3f0; --paper:#fff;
+  --accent:#c98a2b; --tile:#34584f; --line:#d5e0db; --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--mist);color:var(--ink-soft);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Bricolage Grotesque','Figtree',system-ui,sans-serif;color:var(--ink);line-height:1.15}
+h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:700;letter-spacing:-.02em;color:#fff}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;letter-spacing:-.01em;margin-bottom:.6rem}
+h3{font-size:1.1rem;font-weight:500}
+a{color:var(--ink)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+section{padding:62px 0}
+.lede{max-width:58ch;margin-bottom:1.8rem}
+
+header{background:var(--ink);padding:16px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:1.2rem;color:#fff;text-decoration:none}
+.btn{display:inline-block;background:var(--accent);color:#1b1b1b;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;border:2px solid var(--accent);transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:#fff}
+.btn.dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.dark:hover{background:#fff;color:var(--ink)}
+.btn.small{padding:9px 20px;font-size:.95rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* hero */
+.hero{background:var(--ink);color:#d3e2dd;padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero p.sub{font-size:1.18rem;max-width:46ch;margin:1.2rem 0 1.8rem}
+.note{margin-top:1rem;font-size:.95rem;color:#a9c3bb}
+
+/* interactive booking card (what the client sees) */
+.mock{background:var(--paper);border-radius:var(--radius);padding:24px;box-shadow:0 14px 40px rgba(0,0,0,.25);color:var(--ink-soft)}
+.mock h3{margin-bottom:2px}
+.mock small{display:block;margin-bottom:14px;font-size:.9rem}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.slot{font:inherit;font-weight:600;color:var(--ink);background:var(--mist);border:2px solid var(--line);border-radius:10px;padding:12px 0;cursor:pointer;transition:background .2s,border-color .2s}
+.slot:hover{border-color:var(--accent)}
+.slot[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#1b1b1b}
+.confirm{margin-top:14px;min-height:3.2em;font-size:.95rem}
+.mock-note{margin-top:10px;font-size:.82rem;color:var(--ink-soft)}
+
+/* what you get */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.card p{font-size:.97rem;margin-top:4px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{border-top:3px solid var(--accent);padding-top:14px;counter-increment:s}
+.step h3::before{content:counter(s) ". ";color:var(--accent)}
+.step p{margin-top:6px;font-size:.98rem}
+
+/* pricing */
+.price-card{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:var(--radius);padding:30px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.amount{font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:2.4rem;color:var(--ink);line-height:1}
+.amount small{font-family:'Figtree',sans-serif;font-weight:400;font-size:.95rem;color:var(--ink-soft)}
+.price-card ul{list-style:none;margin-top:12px}
+.price-card li{padding:7px 0;border-top:1px solid var(--line);font-size:.97rem}
+.price-card li:first-child{border-top:0}
+.fine{margin-top:14px;font-size:.9rem}
+
+.about{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about .wrap{max-width:720px}
+
+details{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details p{margin-top:10px;font-size:.98rem}
+
+.cta{background:var(--ink);color:#d3e2dd;text-align:left}
+.cta h2{color:#fff}
+.cta .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4rem}
+.cta a.mail{color:#fff}
+footer{padding:24px 0;font-size:.9rem}
+
+@media(max-width:780px){
+  .hero .wrap,.grid,.steps,.price-card{grid-template-columns:1fr}
+  section{padding:46px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.slot{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Bayline Booking</a>
+    <a class="btn small" href="#contact">Free sample</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Let your clients book you online, any time.</h1>
+      <p class="sub">I build simple, professional websites with online booking for physios, therapists and consultants in Gqeberha. You see a free sample made for your practice before you decide anything.</p>
+      <a class="btn" href="https://wa.me/27XXXXXXXXX?text=Hi%2C%20I%27d%20like%20a%20free%20sample%20page%20for%20my%20practice.">Get a free sample on WhatsApp</a>
+      <p class="note">Based in Gqeberha &middot; Set up in days, not weeks</p>
+    </div>
+    <div class="mock" aria-label="Example of what your clients see">
+      <h3>Book an appointment</h3>
+      <small>Tap a time to try it, this is what your clients see</small>
+      <div class="slots" role="group" aria-label="Available times">
+        <button class="slot" aria-pressed="false">08:00</button>
+        <button class="slot" aria-pressed="false">09:30</button>
+        <button class="slot" aria-pressed="false">11:00</button>
+        <button class="slot" aria-pressed="false">13:00</button>
+        <button class="slot" aria-pressed="false">14:30</button>
+        <button class="slot" aria-pressed="false">16:00</button>
+      </div>
+      <p class="confirm" id="confirm" aria-live="polite">Pick a time above.</p>
+      <p class="mock-note">Example only. Your real page shows your own times and services.</p>
+    </div>
+  </div>
+</section>
+
+<section id="get">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <p class="lede">Everything a small practice needs to be found and booked, set up for you.</p>
+    <div class="grid">
+      <div class="card"><h3>A clean one-page website</h3><p>Your services, your story, your hours and your contact details, on a page that works on phones.</p></div>
+      <div class="card"><h3>Online booking</h3><p>Clients choose a time that suits them. Bookings go straight into your calendar.</p></div>
+      <div class="card"><h3>Automatic reminders</h3><p>Confirmation and reminder emails go out by themselves, so fewer people forget.</p></div>
+      <div class="card"><h3>WhatsApp button</h3><p>One tap lets people message you directly, for the questions a calendar can't answer.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="lede">No jargon and no pressure.</p>
+    <div class="steps">
+      <div class="step"><h3>Message me</h3><p>Tell me about your practice. It takes two minutes on WhatsApp.</p></div>
+      <div class="step"><h3>See your free sample</h3><p>I build a sample page for your practice so you can see exactly what you'd get.</p></div>
+      <div class="step"><h3>Go live</h3><p>Happy with it? I set up your booking, connect your calendar and publish it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="price" style="padding-top:0">
+  <div class="wrap">
+    <h2>Simple pricing</h2>
+    <p class="lede">One clear price, agreed before I start.</p>
+    <div class="price-card">
+      <div>
+        <div class="amount">From R1,350 <small>once-off</small></div>
+        <ul>
+          <li>Your one-page website</li>
+          <li>Online booking set up and tested</li>
+          <li>Calendar connection and reminders</li>
+          <li>WhatsApp button</li>
+        </ul>
+      </div>
+      <div>
+        <div class="amount">R250 <small>per month, optional</small></div>
+        <ul>
+          <li>Hosting kept running</li>
+          <li>Small edits to text, hours and prices</li>
+          <li>Monthly check that booking still works</li>
+          <li>Help if anything breaks</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">A .co.za domain costs roughly R100 to R200 a year, paid directly by you and registered in your name. Final price depends on what your practice needs, and I confirm it in writing first.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>Who I am</h2>
+    <p>I'm [Your name], based in Gqeberha. [One or two sentences about your background, for example: "I spend my days talking to customers, so I know what makes people book." Add why you started Bayline Booking and who you most like helping.]</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Questions people ask</h2>
+    <details><summary>Do I need to be technical?</summary><p>No. I set everything up and show you how to see your bookings. You only need an email address and a calendar.</p></details>
+    <details><summary>How long does it take?</summary><p>Once I have your details, usually a few days.</p></details>
+    <details><summary>Do I own my website and booking account?</summary><p>Yes. Your domain and your booking account are in your name, with your own login.</p></details>
+    <details><summary>What if I only want the website, with no monthly fee?</summary><p>That's fine. The monthly plan is optional. I'll show you how to look after the page yourself.</p></details>
+    <details><summary>Is the sample really free?</summary><p>Yes. You see it before you decide, and there's no obligation.</p></details>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="wrap">
+    <h2>Want to see yours?</h2>
+    <p>Send me a message and I'll put together a free sample page for your practice.</p>
+    <div class="row">
+      <a class="btn" href="https://wa.me/27XXXXXXXXX?text=Hi%2C%20I%27d%20like%20a%20free%20sample%20page%20for%20my%20practice.">WhatsApp me</a>
+      <a class="btn mail" href="mailto:[your email]">Email me</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Bayline Booking, Gqeberha.</div>
+</footer>
+
+<script>
+(function(){
+  var slots=document.querySelectorAll('.slot'),out=document.getElementById('confirm');
+  slots.forEach(function(b){
+    b.addEventListener('click',function(){
+      slots.forEach(function(s){s.setAttribute('aria-pressed','false');});
+      b.setAttribute('aria-pressed','true');
+      out.textContent='Booked for '+b.textContent+'. A confirmation email and a reminder are sent automatically.';
+    });
+  });
+})();
+</script>
+</body>
+</html>
